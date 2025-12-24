@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Data Access Platform
 
 A secure platform that enables Data Owners to share their personal data with Data Consumers through a consent-based access control system. The platform ensures privacy, security, and auditability of all data access operations.
@@ -306,3 +307,7 @@ curl -X POST http://localhost:5000/api/auth/register \
 ## License
 
 This project is licensed under the MIT License.
+=======
+# -B2B-SaaS-platform
+WE are building a secure B2B SaaS platform where users control access to their personal data shared with organizations
+>>>>>>> 3b8a92be8a4dac3078b2c89653431173102bbf80
